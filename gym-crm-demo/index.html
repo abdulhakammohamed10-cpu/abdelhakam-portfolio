@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gym CRM Demo — نسخة تجربة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#ffb511;--ink:#29231a;--bg:#151516;--panel:#202023;--line:#363638;--text:#f5f3ee;--muted:#aba8a1;--ok:#4cc38a;--warn:#ffb511;--bad:#ef5f5f}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--text);user-select:none}
+.banner{background:var(--brand);color:var(--ink);text-align:center;padding:6px 10px;font-weight:800;font-size:14px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{margin:0;font-size:20px}header h1 span{color:var(--brand)}
+header small{color:var(--muted)}
+.wrap{display:flex;min-height:calc(100vh - 110px)}
+nav{width:210px;padding:14px;border-left:1px solid var(--line);background:var(--panel)}
+nav button{display:block;width:100%;text-align:right;background:none;border:1px solid transparent;color:var(--text);font:inherit;padding:10px 12px;border-radius:10px;margin-bottom:6px;cursor:pointer}
+nav button[aria-current=page]{background:#ffb51122;border-color:#ffb51155;color:var(--brand);font-weight:700}
+main{flex:1;padding:22px;position:relative;overflow:hidden}
+main::after{content:"DEMO · Gym CRM Demo · ©Abdelhakam";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform:rotate(-24deg);font-size:54px;font-weight:800;color:#ffffff07;pointer-events:none;white-space:nowrap}
+h2{margin:0 0 16px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:20px}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.metric b{display:block;font-size:30px}.metric span{color:var(--muted);font-size:14px}
+.metric.gold{background:var(--brand);color:var(--ink)}.metric.gold span{color:var(--ink)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:right}th{color:var(--muted);font-weight:600}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700}
+.ok{background:#4cc38a22;color:var(--ok)}.warn{background:#ffb51122;color:var(--warn)}.bad{background:#ef5f5f22;color:var(--bad)}
+.btn{background:var(--brand);color:var(--ink);border:0;border-radius:10px;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.btn.sm{padding:4px 10px;font-size:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+input,select{background:#18181a;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit}
+.lanes{display:grid;grid-template-columns:repeat(4,minmax(180px,1fr));gap:12px;overflow:auto}
+.lane{background:#1b1b1d;border:1px solid var(--line);border-radius:14px;padding:10px;min-height:260px}
+.lane h3{font-size:15px;margin:4px 4px 10px;display:flex;justify-content:space-between}
+.lead{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;font-size:14px}
+.lead small{color:var(--muted);display:block}
+.lead .btn{margin-top:6px}
+.cal{display:grid;grid-template-columns:70px repeat(5,1fr);gap:4px;font-size:13px}
+.cal div{background:#1b1b1d;border-radius:8px;padding:8px;min-height:40px}
+.cal .h{background:none;color:var(--muted);text-align:center}
+.cal .slot{cursor:pointer}.cal .slot:hover{outline:1px dashed var(--brand)}
+.cal .booked{background:#ffb51122;color:var(--brand);font-weight:700}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;padding:20px;width:min(420px,92vw)}
+dialog::backdrop{background:#000a}
+dialog label{display:block;margin:10px 0 4px;color:var(--muted);font-size:13px}
+dialog input,dialog select{width:100%}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--brand);color:var(--ink);padding:10px 18px;border-radius:12px;font-weight:700}
+footer{padding:12px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--brand)}
+@media(max-width:760px){.wrap{flex-direction:column}nav{width:auto;display:flex;overflow:auto;border-left:0;border-bottom:1px solid var(--line)}nav button{white-space:nowrap;width:auto;margin:0 0 0 6px}.lanes{grid-template-columns:repeat(4,220px)}main::after{font-size:28px}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<div class="banner">نسخة تجربة — كل البيانات وهمية وبتتمسح لما تعمل تحديث للصفحة</div>
+<header><div><h1>Gym <span>CRM</span> Demo</h1><small>نظام إدارة نادي رياضي · عرض توضيحي</small></div><button class="btn" id="new-sub">+ اشتراك جديد</button></header>
+<div class="wrap"><nav id="nav"></nav><main id="main"></main></div>
+<footer><span>هذه نسخة عرض فقط. النسخة الكاملة (برنامج ويندوز + تطبيق موبايل) متاحة للأندية عند الطلب.</span><span>© عبدالحكم — <a href="../index.html">رجوع للبورتفوليو</a></span></footer>
+<dialog id="dlg"><h3 id="dlg-t"></h3><form id="dlg-f" method="dialog"></form></dialog>
+<div id="toast" hidden></div>
+<script>
+(()=>{
+'use strict';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+const names=['أحمد سالم','محمد خالد','سارة يوسف','عمر فهد','ليلى ناصر','خالد منصور','نورة علي','يوسف حسن','ريم عادل','فيصل سعد','هند ماجد','طارق وليد'];
+const fakePhone=i=>'05X XXX '+String(1000+i*37).slice(-4);
+const plans=[['شهر',299],['3 شهور',799],['6 شهور',1399],['12 جلسة EMS',990]];
+const S={
+ members:names.slice(0,9).map((n,i)=>({id:i+1,name:n,phone:fakePhone(i),plan:plans[i%4][0],price:plans[i%4][1],start:day(-40+i*6),end:day(-10+i*9),paid:i%3!==1})),
+ leads:[['فيصل سعد','new','انستجرام'],['هند ماجد','new','واتساب'],['طارق وليد','contacted','زيارة'],['ريم عادل','trial','جوجل'],['يوسف حسن','won','صديق']].map((l,i)=>({id:i+1,name:l[0],stage:l[1],src:l[2],phone:fakePhone(20+i)})),
+ bookings:{'1-10':'أحمد سالم','2-17':'سارة يوسف','3-19':'عمر فهد','0-18':'ليلى ناصر'}
+};
+const status=m=>{const left=(new Date(m.end)-new Date())/864e5;return left<0?['منتهي','bad']:left<10?['ينتهي قريبًا','warn']:['ساري','ok']};
+const views={
+ dash(){const act=S.members.filter(m=>status(m)[1]!=='bad').length,soon=S.members.filter(m=>status(m)[1]==='warn').length,
+  income=S.members.filter(m=>m.paid).reduce((a,m)=>a+m.price,0),due=S.members.filter(m=>!m.paid).reduce((a,m)=>a+m.price,0);
+  return `<h2>لوحة التحكم</h2><div class="metrics">
+  <div class="metric gold"><span>اشتراكات سارية</span><b>${act}</b></div>
+  <div class="metric"><span>تنتهي خلال 10 أيام</span><b>${soon}</b></div>
+  <div class="metric"><span>المحصّل (ر.س)</span><b>${income.toLocaleString('ar-EG')}</b></div>
+  <div class="metric"><span>مستحقات متأخرة (ر.س)</span><b>${due.toLocaleString('ar-EG')}</b></div>
+  <div class="metric"><span>عملاء محتملين</span><b>${S.leads.filter(l=>l.stage!=='won').length}</b></div></div>
+  <div class="card"><h3 style="margin-top:0">متابعات اليوم</h3><table><tr><th>العميل</th><th>السبب</th><th></th></tr>
+  ${S.members.filter(m=>status(m)[1]!=='ok'||!m.paid).map(m=>`<tr><td>${esc(m.name)}</td><td>${!m.paid?'دفعة متأخرة':'تجديد الاشتراك'}</td><td><button class="btn sm" data-done="${m.id}">تم التواصل</button></td></tr>`).join('')||'<tr><td colspan=3>لا يوجد</td></tr>'}</table></div>`},
+ members(){return `<h2>المشتركين</h2><div class="row"><input id="q" placeholder="ابحث بالاسم…"><select id="f"><option value="">كل الحالات</option><option value="ok">ساري</option><option value="warn">ينتهي قريبًا</option><option value="bad">منتهي</option></select></div>
+  <div class="card"><table id="mt"></table></div>`},
+ leads(){const st=[['new','جديد'],['contacted','تم التواصل'],['trial','حصة تجربة'],['won','اشترك']];
+  return `<h2>العملاء المحتملين</h2><div class="row"><button class="btn" id="add-lead">+ عميل محتمل</button></div><div class="lanes">${st.map(([k,t],i)=>`<div class="lane"><h3>${t}<span class="pill warn">${S.leads.filter(l=>l.stage===k).length}</span></h3>
+  ${S.leads.filter(l=>l.stage===k).map(l=>`<div class="lead"><b>${esc(l.name)}</b><small>${esc(l.src)} · ${l.phone}</small>${i<3?`<button class="btn sm" data-move="${l.id}" data-to="${st[i+1][0]}">← ${st[i+1][1]}</button>`:''}</div>`).join('')}</div>`).join('')}</div>`},
+ cal(){const days=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس'];let h='<div class="cal"><div class="h"></div>'+days.map(d=>`<div class="h">${d}</div>`).join('');
+  for(let t=8;t<=21;t++){h+=`<div class="h">${t}:00</div>`;for(let d=0;d<5;d++){const k=d+'-'+t,b=S.bookings[k];h+=`<div class="slot ${b?'booked':''}" data-slot="${k}">${b?esc(b):''}</div>`}}
+  return `<h2>جدول جلسات EMS</h2><p style="color:var(--muted)">اضغط على أي خانة فاضية عشان تحجز، أو على حجز عشان تلغيه.</p>${h}</div>`}
+};
+const navItems=[['dash','لوحة التحكم'],['members','المشتركين'],['leads','العملاء المحتملين'],['cal','الحجوزات']];
+let cur='dash';
+function render(){
+ $('#nav').innerHTML=navItems.map(([k,t])=>`<button data-v="${k}" ${k===cur?'aria-current="page"':''}>${t}</button>`).join('');
+ $('#main').innerHTML=views[cur]();
+ if(cur==='members')drawMembers();
+}
+function drawMembers(){const q=($('#q').value||'').trim(),f=$('#f').value;
+ $('#mt').innerHTML='<tr><th>الاسم</th><th>الجوال</th><th>الباقة</th><th>النهاية</th><th>الحالة</th><th>الدفع</th><th></th></tr>'+
+ S.members.filter(m=>m.name.includes(q)&&(!f||status(m)[1]===f)).map(m=>{const[s,c]=status(m);return `<tr><td>${esc(m.name)}</td><td dir="ltr">${m.phone}</td><td>${esc(m.plan)}</td><td>${m.end}</td><td><span class="pill ${c}">${s}</span></td><td>${m.paid?'<span class="pill ok">مدفوع</span>':`<button class="btn sm" data-pay="${m.id}">تحصيل ${m.price}</button>`}</td><td><button class="btn sm ghost" data-renew="${m.id}">تجديد شهر</button></td></tr>`}).join('');}
+function toast(t){const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2200)}
+function ask(title,fields,ok){$('#dlg-t').textContent=title;
+ $('#dlg-f').innerHTML=fields.map(f=>`<label>${f.l}</label>`+(f.o?`<select name="${f.n}">${f.o.map(o=>`<option>${esc(o)}</option>`).join('')}</select>`:`<input name="${f.n}" required maxlength="40">`)).join('')+
+ '<div class="row" style="margin-top:16px"><button class="btn" value="ok">حفظ</button><button class="btn ghost" value="cancel" formnovalidate>إلغاء</button></div>';
+ const d=$('#dlg');d.onclose=()=>{if(d.returnValue==='ok'){ok(Object.fromEntries(new FormData($('#dlg-f'))));render()}};d.showModal()}
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-slot]');if(!t)return;const D=t.dataset;
+ if(D.v){cur=D.v;render()}
+ else if(D.pay){S.members.find(m=>m.id==D.pay).paid=true;toast('تم تسجيل الدفعة');render()}
+ else if(D.renew){const m=S.members.find(m=>m.id==D.renew),b=new Date(Math.max(new Date(m.end),Date.now()));b.setDate(b.getDate()+30);m.end=b.toISOString().slice(0,10);toast('تم التجديد حتى '+m.end);render()}
+ else if(D.done){toast('تم تسجيل المتابعة');t.closest('tr').remove()}
+ else if(D.move){S.leads.find(l=>l.id==D.move).stage=D.to;if(D.to==='won')toast('🎉 اشترك!');render()}
+ else if(D.slot){const k=D.slot;if(S.bookings[k]){delete S.bookings[k];toast('تم إلغاء الحجز');render()}else ask('حجز جلسة',[{l:'المشترك',n:'m',o:S.members.map(m=>m.name)}],v=>{S.bookings[k]=v.m;toast('تم الحجز')})}
+ else if(t.id==='add-lead')ask('عميل محتمل جديد',[{l:'الاسم',n:'name'},{l:'المصدر',n:'src',o:['انستجرام','تيك توك','واتساب','زيارة','جوجل']}],v=>{S.leads.push({id:Date.now(),name:v.name,src:v.src,stage:'new',phone:'05X XXX XXXX'});toast('تمت الإضافة')})
+ else if(t.id==='new-sub')ask('اشتراك جديد',[{l:'اسم المشترك',n:'name'},{l:'الباقة',n:'plan',o:plans.map(p=>p[0]+' — '+p[1]+' ر.س')}],v=>{const p=plans.find(p=>v.plan.startsWith(p[0]));S.members.unshift({id:Date.now(),name:v.name,phone:'05X XXX XXXX',plan:p[0],price:p[1],start:day(0),end:day(30),paid:false});cur='members';toast('تم إنشاء الاشتراك')});
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'||e.target.id==='f')drawMembers()});
+render();
+})();
+</script>
+</body>
+</html>
