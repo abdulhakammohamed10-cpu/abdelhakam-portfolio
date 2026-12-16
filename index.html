@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080c15">
-  <meta name="description" content="Abdelhakam Mohamed builds apps and platforms, creates videos with AI, and covers AI news through short explainers.">
+  <meta name="description" content="Abdelhakam Mohamed builds apps and platforms and makes video ads with AI for brands in Saudi Arabia and Egypt.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Abdelhakam Mohamed | Software &amp; AI Video">
-  <meta property="og:description" content="Try the apps, watch AI videos, and explore interactive guides and video production resources.">
+  <meta property="og:description" content="Watch client ads made with AI, try the apps, and explore AI explainers and video production resources.">
   <meta property="og:url" content="https://abdulhakammohamed10-cpu.github.io/abdelhakam-portfolio/">
   <meta property="og:image" content="https://abdulhakammohamed10-cpu.github.io/abdelhakam-portfolio/media/portrait.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -15,8 +15,9 @@
   <link rel="icon" href="media/portrait.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=sections">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Cairo:wght@500;700&amp;family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css?v=ads">
+  <script src="ads.js?v=ads" defer></script>
   <title>Abdelhakam Mohamed | Software &amp; AI Video</title>
 </head>
 <body>
@@ -25,6 +26,7 @@
     <div class="shell masthead-inner">
       <a class="wordmark" href="#top" aria-label="Abdelhakam Mohamed, home">AM<span>.</span></a>
       <nav aria-label="Main navigation">
+        <a href="#ads">Ads</a>
         <a href="#projects">Projects</a>
         <a href="#videos">AI Videos</a>
         <a href="#resources">Resources</a>
@@ -38,17 +40,146 @@
     <section class="hero shell" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow hero-name"><span aria-hidden="true"></span> Abdelhakam Mohamed</p>
-        <h1 id="hero-title">I build software.<br>I tell stories <em>with AI.</em></h1>
-        <p class="hero-intro">Apps &amp; platforms · AI videos &amp; explainers</p>
+        <h1 id="hero-title">I build software.<br>I tell stories <em>with&nbsp;AI.</em></h1>
+        <p class="hero-intro">Apps &amp; platforms · AI video ads · AI explainers</p>
         <div class="actions">
-          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
-          <a class="button button-outline" href="#videos">Watch AI videos <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#ads">Watch the ads <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <div class="hero-portrait">
         <div class="portrait-field" aria-hidden="true"></div>
         <img src="media/portrait.webp" width="640" height="640" alt="Abdelhakam Mohamed in a blue neon portrait" fetchpriority="high">
       </div>
+    </section>
+
+    <section class="shell ads" id="ads" aria-labelledby="ads-title">
+      <div class="section-head">
+        <h2 id="ads-title">Client ads<span>.</span></h2>
+        <p>11 ads for a gym in Saudi Arabia, a café in Egypt and a dental brand. AI video, voice and motion design, cut for Reels and TikTok.</p>
+      </div>
+      <div class="ad-toolbar">
+        <div class="ad-filters" role="group" aria-label="Show ads by brand">
+          <button type="button" data-filter="all" aria-pressed="true">All <span>11</span></button>
+          <button type="button" data-filter="chart20fit" aria-pressed="false">Chart20Fit · Gym <span>4</span></button>
+          <button type="button" data-filter="samaa" aria-pressed="false">Samaa Beirut · Café <span>6</span></button>
+          <button type="button" data-filter="dental" aria-pressed="false">Your Mouth Speaks · Dental <span>1</span></button>
+        </div>
+        <div class="rail-arrows">
+          <button type="button" class="rail-prev" aria-label="Scroll the ads back"><span aria-hidden="true">←</span></button>
+          <button type="button" class="rail-next" aria-label="Scroll the ads forward"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <ul class="ad-rail" aria-label="Client ads">
+        <li class="ad-card" data-brand="samaa" data-desc="The sun explodes and the world burns, except one café that stays open.">
+          <a class="ad-thumb" href="media/ads/samaa-world-ends.mp4" aria-label="Play Even if the world ends, Samaa Beirut, 1:00">
+            <img src="media/ads/samaa-world-ends.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">1:00</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>Even if the world ends</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«حتى لو العالم انتهى»</p>
+          <p class="ad-tools">ChatGPT stills · Google Vids · ElevenLabs · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="chart20fit" data-desc="A full EMS workout in 20 minutes, for people who can’t find time for the gym.">
+          <a class="ad-thumb" href="media/ads/chart20fit-no-time.mp4" aria-label="Play No time for the gym?, Chart20Fit, 0:25">
+            <img src="media/ads/chart20fit-no-time.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:25</span>
+          </a>
+          <p class="ad-brand">Chart20Fit · EMS gym</p>
+          <h3>No time for the gym?</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«ما عندك وقت؟»</p>
+          <p class="ad-tools">Google Vids · ElevenLabs · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="dental" data-desc="A cartoon dentist explains when an interdental brush works better than floss.">
+          <a class="ad-thumb" href="media/ads/dental-brush-or-floss.mp4" aria-label="Play Brush or floss?, Your Mouth Speaks, 1:00">
+            <img src="media/ads/dental-brush-or-floss.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">1:00</span>
+          </a>
+          <p class="ad-brand">Your Mouth Speaks · Dental</p>
+          <h3>Brush or floss?</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«فرشة بين السنان ولا الخيط؟»</p>
+          <p class="ad-tools">Google Vids · CapCut</p>
+        </li>
+        <li class="ad-card" data-brand="samaa" data-desc="A tired customer flies in, lands in the staff’s arms and finally gets to relax.">
+          <a class="ad-thumb" href="media/ads/samaa-flying.mp4" aria-label="Play Peace of mind comes first, Samaa Beirut, 0:30">
+            <img src="media/ads/samaa-flying.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:30</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>Peace of mind comes first</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«راحتك النفسية أهم حاجة عندنا»</p>
+          <p class="ad-tools">Higgsfield · ElevenLabs</p>
+        </li>
+        <li class="ad-card" data-brand="chart20fit" data-desc="How the EMS suit works: electrodes, electric pulses and every muscle at once.">
+          <a class="ad-thumb" href="media/ads/chart20fit-ems-suit.mp4" aria-label="Play How the EMS suit works, Chart20Fit, 0:32">
+            <img src="media/ads/chart20fit-ems-suit.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:32</span>
+          </a>
+          <p class="ad-brand">Chart20Fit · EMS gym</p>
+          <h3>How the EMS suit works</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«وقتك ضيق؟»</p>
+          <p class="ad-tools">Google Vids · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="samaa" data-desc="The owner walks in and the whole staff breaks into a viral dance under the café sign." data-silent>
+          <a class="ad-thumb" href="media/ads/samaa-staff-dance.mp4" aria-label="Play The staff dance, Samaa Beirut, 0:17">
+            <img src="media/ads/samaa-staff-dance.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:17</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>The staff dance</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«صاحب الكافيه نزل يرقص»</p>
+          <p class="ad-tools">ChatGPT stills · Higgsfield · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="chart20fit" data-desc="The club’s coach explains EMS training, with captions and titles cut to his voice.">
+          <a class="ad-thumb" href="media/ads/chart20fit-captain-fayez.mp4" aria-label="Play Meet Captain Fayez, Chart20Fit, 0:35">
+            <img src="media/ads/chart20fit-captain-fayez.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:35</span>
+          </a>
+          <p class="ad-brand">Chart20Fit · EMS gym</p>
+          <h3>Meet Captain Fayez</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«أنا الكابتن فايز»</p>
+          <p class="ad-tools">Google Vids · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="samaa" data-desc="A cartoon love story set in the café: a hidden ad told through one song." data-silent>
+          <a class="ad-thumb" href="media/ads/samaa-cartoon-story.mp4" aria-label="Play A cartoon love story, Samaa Beirut, 0:21">
+            <img src="media/ads/samaa-cartoon-story.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:21</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>A cartoon love story</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«بتحلوي مع الزمن»</p>
+          <p class="ad-tools">ChatGPT drawings · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="chart20fit" data-desc="Muscles light up as the EMS suit works, with the club’s WhatsApp at the end.">
+          <a class="ad-thumb" href="media/ads/chart20fit-ems-glow.mp4" aria-label="Play Muscles that glow, Chart20Fit, 0:15">
+            <img src="media/ads/chart20fit-ems-glow.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:15</span>
+          </a>
+          <p class="ad-brand">Chart20Fit · EMS gym</p>
+          <h3>Muscles that glow</h3>
+          <p class="ad-tools">CapCut AI · Remotion</p>
+        </li>
+        <li class="ad-card" data-brand="samaa" data-desc="Fresh juices from the bar to the terrace, from sunset into the night.">
+          <a class="ad-thumb" href="media/ads/samaa-juice-night.mp4" aria-label="Play Juice night, Samaa Beirut, 0:27">
+            <img src="media/ads/samaa-juice-night.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:27</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>Juice night</h3>
+          <p class="ad-tools">CapCut AI</p>
+        </li>
+        <li class="ad-card" data-brand="samaa" data-desc="An animated story that asks guests for a Google review, in the brand’s colors.">
+          <a class="ad-thumb" href="media/ads/samaa-google-reviews.mp4" aria-label="Play Rate us on Google, Samaa Beirut, 0:11">
+            <img src="media/ads/samaa-google-reviews.jpg" width="540" height="960" loading="lazy" alt="">
+            <span class="ad-play" aria-hidden="true"></span><span class="ad-duration" aria-hidden="true">0:11</span>
+          </a>
+          <p class="ad-brand">Samaa Beirut · Café</p>
+          <h3>Rate us on Google</h3>
+          <p class="ad-hook" lang="ar" dir="rtl">«قيّمنا على جوجل»</p>
+          <p class="ad-tools">Remotion motion graphics</p>
+        </li>
+      </ul>
     </section>
 
     <section class="shell work" id="projects" aria-labelledby="work-title">
@@ -79,7 +210,10 @@
             <p class="project-type">Windows 2.4.16 · Android 0.5.1-dev</p>
             <h3>Chart20Fit</h3>
             <p>Club management software for memberships, bookings and client follow-ups. Try the latest Android interface with sample data.</p>
-            <a class="project-link" href="https://chart20fit-mobile-sandbox.vercel.app/" target="_blank" rel="noopener noreferrer">Try the Android demo <span aria-hidden="true">↗</span></a>
+            <div class="video-links">
+              <a class="project-link" href="https://chart20fit-mobile-sandbox.vercel.app/" target="_blank" rel="noopener noreferrer">Try the Android demo <span aria-hidden="true">↗</span></a>
+              <a class="project-link supporting-link" href="#ads" data-filter-link="chart20fit">Watch their ads <span aria-hidden="true">↑</span></a>
+            </div>
           </div>
         </article>
 
@@ -174,7 +308,7 @@
       <p class="eyebrow">About</p>
       <div class="about-grid">
         <h2 id="about-title">Abdelhakam<br>Mohamed<span>.</span></h2>
-        <p>I’m an Egyptian software developer based in Saudi Arabia. I build apps, websites and data tools, make short videos with AI, and explain what’s new in AI.</p>
+        <p>I’m an Egyptian software developer and AI video maker based in Saudi Arabia. I build apps, websites and data tools, make video ads for brands with AI, from the script and voice to the final cut, and explain what’s new in AI.</p>
       </div>
     </section>
 
@@ -183,7 +317,7 @@
         <div>
           <p class="eyebrow">Contact</p>
           <h2 id="contact-title">Have a project in mind?</h2>
-          <p>Send me a message about your app, website or video.</p>
+          <p>Send me a message about your app, website or ad.</p>
         </div>
         <a class="button button-primary" href="https://www.instagram.com/abdelhakam14/" target="_blank" rel="noopener noreferrer">Message @abdelhakam14 <span aria-hidden="true">↗</span></a>
       </div>
@@ -194,5 +328,27 @@
     <p>© 2026 Abdelhakam Mohamed</p>
     <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
+
+  <dialog class="ad-player" id="ad-player" aria-labelledby="ad-player-title">
+    <div class="ad-player-inner">
+      <div class="ad-player-stage">
+        <video id="ad-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="ad-player-caption">
+        <p class="ad-brand" id="ad-player-brand"></p>
+        <h3 id="ad-player-title"></h3>
+        <p class="ad-hook" id="ad-player-hook" lang="ar" dir="rtl"></p>
+        <p class="ad-player-desc" id="ad-player-desc"></p>
+        <p class="ad-tools" id="ad-player-tools"></p>
+        <p class="ad-silent" id="ad-player-silent" hidden>Music removed in this web version.</p>
+        <div class="ad-player-nav">
+          <button type="button" class="ad-prev" aria-label="Previous ad"><span aria-hidden="true">←</span></button>
+          <span class="ad-count" id="ad-player-count"></span>
+          <button type="button" class="ad-next" aria-label="Next ad"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <button type="button" class="ad-player-close" aria-label="Close the video"><span aria-hidden="true">✕</span></button>
+    </div>
+  </dialog>
 </body>
 </html>
