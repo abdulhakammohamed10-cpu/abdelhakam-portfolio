@@ -81,6 +81,7 @@
     if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
   });
   dialog.addEventListener('close', () => {
+    if (dialog.open) return; // reopened before this late close event: keep the new video
     video.pause();
     video.removeAttribute('src');
     video.load();
